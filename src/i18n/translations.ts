@@ -8,6 +8,7 @@ export const translations = {
     navHub: 'Tools',
     navConverter: 'Converter',
     navCompress: 'Compress',
+    navFlipbook: 'Flipbook PDF',
     heroTitle: 'Private, fast file tools in your browser.',
     heroSubtitle:
       'Convert and compress images, PDFs, videos, and GIFs directly on your device using WebAssembly and WebCodecs. Your files never leave your computer.',
@@ -21,6 +22,29 @@ export const translations = {
     toolCompressTitle: 'Alte Compress',
     toolCompressDesc:
       'Shrink Images, PDFs, Videos, and GIFs locally with MozJPEG, WebP, AVIF, Ghostscript WASM, WebCodecs, and Gifsicle.',
+    toolFlipbookTitle: 'Flipbook to PDF',
+    toolFlipbookDesc:
+      'Paste a FlipHTML5 book link to extract its pages and assemble a downloadable PDF directly in your browser.',
+    flipUrlLabel: 'FlipHTML5 Book URL',
+    flipUrlPlaceholder: 'https://online.fliphtml5.com/abcde/fghij/',
+    flipStartBtn: 'Convert to PDF',
+    flipHint:
+      'Works directly in your browser with public FlipHTML5 links (both standard image pages and encrypted ZIP/PDF pages).',
+    flipMultiHint:
+      'You can add more links while existing downloads are running.',
+    flipEmpty: 'Paste a FlipHTML5 URL above to start converting to PDF.',
+    flipInvalidUrl:
+      'Please enter a valid FlipHTML5 book URL (e.g. https://online.fliphtml5.com/abcde/fghij/).',
+    flipStageConfig: 'Reading book configuration...',
+    flipStagePages: 'Extracting pages',
+    flipStageBuilding: 'Building PDF...',
+    flipDownloadPdf: 'Download PDF',
+    flipCancel: 'Cancel',
+    flipCancelled: 'Cancelled by user.',
+    flipRetry: 'Retry',
+    flipFailed: 'Download failed.',
+    flipPagesUnit: 'pages',
+    flipSkippedUnit: 'skipped',
     dropTitle: 'Drop files or folders here',
     dropSubtitle: 'or click to browse from your device',
     pickFiles: 'Select Files',
@@ -73,6 +97,7 @@ export const translations = {
     navHub: 'Araçlar',
     navConverter: 'Converter',
     navCompress: 'Compress',
+    navFlipbook: 'Flipbook PDF',
     heroTitle: 'Tarayıcıda çalışan hızlı ve gizli dosya araçları.',
     heroSubtitle:
       'Görsel, PDF, video ve GIF dosyalarını WebAssembly ve WebCodecs ile doğrudan kendi cihazında dönüştür ve sıkıştır. Dosyaların asla cihazından dışarı çıkmaz.',
@@ -86,6 +111,29 @@ export const translations = {
     toolCompressTitle: 'Alte Compress',
     toolCompressDesc:
       'Görsel, PDF, Video ve GIF dosyalarını MozJPEG, WebP, AVIF, Ghostscript WASM, WebCodecs ve Gifsicle ile lokalde küçült.',
+    toolFlipbookTitle: 'Flipbook → PDF',
+    toolFlipbookDesc:
+      'FlipHTML5 kitap bağlantısını yapıştır, sayfaları doğrudan tarayıcıda çöz ve tek bir PDF olarak indir.',
+    flipUrlLabel: 'FlipHTML5 Kitap Bağlantısı',
+    flipUrlPlaceholder: 'https://online.fliphtml5.com/abcde/fghij/',
+    flipStartBtn: 'PDF Oluştur',
+    flipHint:
+      'Herkese açık FlipHTML5 bağlantılarıyla doğrudan tarayıcıda çalışır (hem görsel hem şifreli ZIP/PDF sayfalarını destekler).',
+    flipMultiHint:
+      'Mevcut indirmelerin bitmesini beklemeden yeni bağlantılar ekleyebilirsin.',
+    flipEmpty: 'PDF’e dönüştürmek için yukarıya bir FlipHTML5 bağlantısı yapıştır.',
+    flipInvalidUrl:
+      'Lütfen geçerli bir FlipHTML5 kitap bağlantısı gir (örn. https://online.fliphtml5.com/abcde/fghij/).',
+    flipStageConfig: 'Kitap yapılandırması okunuyor...',
+    flipStagePages: 'Sayfalar indiriliyor',
+    flipStageBuilding: 'PDF oluşturuluyor...',
+    flipDownloadPdf: 'PDF İndir',
+    flipCancel: 'İptal',
+    flipCancelled: 'Kullanıcı tarafından iptal edildi.',
+    flipRetry: 'Tekrar Dene',
+    flipFailed: 'İndirme başarısız oldu.',
+    flipPagesUnit: 'sayfa',
+    flipSkippedUnit: 'atlandı',
     dropTitle: 'Dosyaları veya klasörleri buraya bırak',
     dropSubtitle: 'veya cihazından seçmek için tıkla',
     pickFiles: 'Dosya Seç',

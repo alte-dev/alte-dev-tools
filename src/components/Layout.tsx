@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import { ShieldCheck, ArrowRightLeft, Minimize2, LayoutGrid } from 'lucide-react';
+import { ShieldCheck, ArrowRightLeft, Minimize2, LayoutGrid, BookOpen } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
 
 export function Layout({ children }: { children: React.ReactNode }) {
@@ -44,6 +44,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
               <NavLink to="/compress" className={navClass}>
                 <Minimize2 className="w-3.5 h-3.5" />
                 {t('navCompress')}
+              </NavLink>
+              <NavLink to="/flipbook" className={navClass}>
+                <BookOpen className="w-3.5 h-3.5" />
+                {t('navFlipbook')}
               </NavLink>
             </nav>
           </div>
@@ -90,6 +94,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <NavLink to="/compress" className={navClass}>
             <Minimize2 className="w-3.5 h-3.5" />
             {t('navCompress')}
+          </NavLink>
+          <NavLink to="/flipbook" className={navClass}>
+            <BookOpen className="w-3.5 h-3.5" />
+            {t('navFlipbook')}
           </NavLink>
         </div>
       </header>

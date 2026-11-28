@@ -4,6 +4,7 @@ import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 import { ConverterPage } from './pages/ConverterPage';
 import { CompressPage } from './pages/CompressPage';
+import { FlipbookPage } from './pages/FlipbookPage';
 
 export function App() {
   return (
@@ -14,6 +15,7 @@ export function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/converter" element={<ConverterPage />} />
             <Route path="/compress" element={<CompressPage />} />
+            <Route path="/flipbook" element={<FlipbookPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Layout>

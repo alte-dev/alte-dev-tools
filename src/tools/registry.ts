@@ -1,8 +1,8 @@
 export interface ToolDefinition {
   id: string;
   path: string;
-  titleKey: 'toolConverterTitle' | 'toolCompressTitle';
-  descKey: 'toolConverterDesc' | 'toolCompressDesc';
+  titleKey: 'toolConverterTitle' | 'toolCompressTitle' | 'toolFlipbookTitle';
+  descKey: 'toolConverterDesc' | 'toolCompressDesc' | 'toolFlipbookDesc';
   formats: string[];
   accent: string;
 }
@@ -23,5 +23,13 @@ export const TOOL_REGISTRY: ToolDefinition[] = [
     descKey: 'toolCompressDesc',
     formats: ['Image', 'PDF', 'MP4 / WebM', 'GIF'],
     accent: 'from-emerald-500/20 to-teal-500/10 border-emerald-500/30',
+  },
+  {
+    id: 'flipbook',
+    path: '/flipbook',
+    titleKey: 'toolFlipbookTitle',
+    descKey: 'toolFlipbookDesc',
+    formats: ['FlipHTML5', 'PDF'],
+    accent: 'from-amber-500/20 to-orange-500/10 border-amber-500/30',
   },
 ];
