@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, ShieldCheck, Layers, ArrowRightLeft, Minimize2, BookOpen } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Layers, ArrowRightLeft, Minimize2, BookOpen, FileText } from 'lucide-react';
 import { TOOL_REGISTRY } from '../tools/registry';
 import { useLanguage } from '../i18n/LanguageContext';
 
@@ -7,6 +7,7 @@ export function HomePage() {
   const { t } = useLanguage();
 
   const iconFor = (id: string) => {
+    if (id === 'pdf') return <FileText className="w-5 h-5 text-rose-400" />;
     if (id === 'converter') return <ArrowRightLeft className="w-5 h-5 text-indigo-400" />;
     if (id === 'flipbook') return <BookOpen className="w-5 h-5 text-amber-400" />;
     return <Minimize2 className="w-5 h-5 text-emerald-400" />;

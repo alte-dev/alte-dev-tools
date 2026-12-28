@@ -6,6 +6,7 @@ export const translations = {
     brandTagline: 'Converter & Compress',
     localBadge: '100% Local · Zero Uploads',
     navHub: 'Tools',
+    navPdf: 'PDF Toolkit',
     navConverter: 'Converter',
     navCompress: 'Compress',
     navFlipbook: 'Flipbook PDF',
@@ -16,6 +17,9 @@ export const translations = {
     comingSoon: 'Extensible Architecture',
     comingSoonDesc:
       'Built as a modular tool suite so new browser-local utilities can be added cleanly as separate pages.',
+    toolPdfTitle: 'Alte PDF Toolkit',
+    toolPdfDesc:
+      '35 browser-local PDF tools: Merge with Page Mode & per-page rotation, print orientation normalizer, Split, Organize, Watermark, Sign, Crop, Protect, Compare & more.',
     toolConverterTitle: 'Alte Converter',
     toolConverterDesc:
       'Web edition of Alte macOS File Converter. Batch convert PNG, JPEG, WebP, AVIF, HEIC, SVG to WebP, JPEG, PNG, AVIF, or PDF.',
@@ -101,6 +105,7 @@ export const translations = {
     brandTagline: 'Converter & Compress',
     localBadge: '%100 Lokal · Sunucuya Yüklenmez',
     navHub: 'Araçlar',
+    navPdf: 'PDF Araçları',
     navConverter: 'Converter',
     navCompress: 'Compress',
     navFlipbook: 'Flipbook PDF',
@@ -111,6 +116,9 @@ export const translations = {
     comingSoon: 'Genişletilebilir Yapı',
     comingSoonDesc:
       'Modüler olarak tasarlandı; ileride yeni lokal araçlar kolayca ayrı sayfalar halinde eklenebilir.',
+    toolPdfTitle: 'Alte PDF Araçları',
+    toolPdfDesc:
+      '35 adet lokal PDF aracı: Sayfa modunda tek tek döndürmeli PDF Birleştirme, yatay/dikey baskı eşitleme, Böl, Düzenle, Filigran, İmza, Kırp, Şifrele, Karşılaştır ve daha fazlası.',
     toolConverterTitle: 'Alte Converter',
     toolConverterDesc:
       'Alte macOS File Converter’ın web sürümü. PNG, JPEG, WebP, AVIF, HEIC, SVG dosyalarını toplu olarak WebP, JPEG, PNG, AVIF veya PDF’e dönüştür.',
