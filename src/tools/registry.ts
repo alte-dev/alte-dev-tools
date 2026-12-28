@@ -1,13 +1,21 @@
 export interface ToolDefinition {
   id: string;
   path: string;
-  titleKey: 'toolConverterTitle' | 'toolCompressTitle' | 'toolFlipbookTitle';
-  descKey: 'toolConverterDesc' | 'toolCompressDesc' | 'toolFlipbookDesc';
+  titleKey: 'toolConverterTitle' | 'toolCompressTitle' | 'toolFlipbookTitle' | 'toolPdfTitle';
+  descKey: 'toolConverterDesc' | 'toolCompressDesc' | 'toolFlipbookDesc' | 'toolPdfDesc';
   formats: string[];
   accent: string;
 }
 
 export const TOOL_REGISTRY: ToolDefinition[] = [
+  {
+    id: 'pdf',
+    path: '/pdf',
+    titleKey: 'toolPdfTitle',
+    descKey: 'toolPdfDesc',
+    formats: ['Merge + Rotate', 'Split', 'Watermark', 'Sign', 'Protect', '35 Tools'],
+    accent: 'from-rose-500/20 to-indigo-500/10 border-rose-500/30',
+  },
   {
     id: 'converter',
     path: '/converter',

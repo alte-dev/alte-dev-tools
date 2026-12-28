@@ -104,8 +104,7 @@ export function DropZone({
           ref={folderInputRef}
           type="file"
           multiple
-          // @ts-expect-error webkitdirectory is supported in modern browsers
-          webkitdirectory=""
+          {...({ webkitdirectory: '' } as Record<string, string>)}
           className="hidden"
           onChange={(e) => {
             const files = Array.from(e.target.files || []);

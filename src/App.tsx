@@ -5,6 +5,7 @@ import { HomePage } from './pages/HomePage';
 import { ConverterPage } from './pages/ConverterPage';
 import { CompressPage } from './pages/CompressPage';
 import { FlipbookPage } from './pages/FlipbookPage';
+import { PdfToolkitPage } from './pages/PdfToolkitPage';
 
 export function App() {
   return (
@@ -16,6 +17,8 @@ export function App() {
             <Route path="/converter" element={<ConverterPage />} />
             <Route path="/compress" element={<CompressPage />} />
             <Route path="/flipbook" element={<FlipbookPage />} />
+            <Route path="/pdf" element={<PdfToolkitPage />} />
+            <Route path="/pdf/:toolId" element={<PdfToolkitPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Layout>
